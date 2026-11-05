@@ -1,0 +1,103 @@
+name: Submit an Awesome Game Dev Resource
+description: Suggest a new engine, asset pack, tool, or tutorial for the repository.
+labels: ["enhancement", "pending-review"]
+assignees: []
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping to improve the **Awesome Game Development** repository! 🎮 Let's get your resource added.
+
+  - type: input
+    id: resource_name
+    attributes:
+      label: Resource Name
+      description: What is the name of the tool or resource?
+      placeholder: e.g., Godot Engine
+    validations:
+      required: true
+
+  - type: input
+    id: resource_link
+    attributes:
+      label: Link
+      description: The official URL or GitHub repository link.
+      placeholder: https://...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      description: Which section of the README does this belong in?
+      options:
+        - 🚀 Game Engines — General Purpose (2D & 3D)
+        - 🚀 Game Engines — 2D-Focused
+        - 🚀 Game Engines — 3D-Focused
+        - 🚀 Game Engines — Fantasy Consoles & Retro
+        - 🚀 Game Engines — Web & HTML5
+        - 🚀 Game Engines — ECS Frameworks
+        - 🖥 Programming Languages & Frameworks
+        - 🎨 Art & Assets — 2D Art & Pixel Art
+        - 🎨 Art & Assets — 2D Animation & Skeletal
+        - 🎨 Art & Assets — 3D Modeling & Sculpting
+        - 🎨 Art & Assets — 3D Animation
+        - 🎨 Art & Assets — Textures, Materials & Shaders
+        - 🎨 Art & Assets — VFX & Particles
+        - 🎨 Art & Assets — Free Asset Repositories
+        - 🎨 Art & Assets — Fonts for Games
+        - 🎵 Audio & Music — Middleware
+        - 🎵 Audio & Music — DAWs & Music Creation
+        - 🎵 Audio & Music — Sound Effects & Generators
+        - 🎵 Audio & Music — Free Audio Resources
+        - 🎮 Game Design & Theory
+        - 🗺 Level Design & World Building
+        - 🧠 AI & Procedural Generation
+        - 📐 Physics Engines
+        - 🎭 UI / UX Frameworks
+        - 🌐 Networking & Multiplayer
+        - 🔧 Version Control & Collaboration
+        - 🧪 Testing, Debugging & Profiling
+        - 📦 Build, CI/CD & Distribution
+        - 📱 Platform SDKs & XR
+        - ♿ Accessibility
+        - 💰 Marketing, Analytics & Monetization
+        - 📚 Learning & Tutorials
+    validations:
+      required: true
+
+  - type: input
+    id: description
+    attributes:
+      label: Short Description
+      description: A 1 or 2 sentence objective description of what this does.
+      placeholder: e.g., Free, exceptionally lightweight, open-source 2D and 3D game engine.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: pricing
+    attributes:
+      label: Pricing
+      description: What is the pricing model?
+      options:
+        - Free / Open Source
+        - Freemium (free tier available)
+        - Paid
+        - Free for indie / small teams
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: guidelines
+    attributes:
+      label: Checklist
+      options:
+        - label: I have searched the current `README.md` and this resource is not already listed.
+          required: true
+        - label: This link works and does not point to pirated/illegal content.
+          required: true
+        - label: I have read the `CONTRIBUTING.md` guidelines.
+          required: true

@@ -1,0 +1,35 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+.directory
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Node (if landing page added later)
+node_modules/
+dist/
+.env
+.env.local
+
+# Personal game projects: kept locally, not part of the published list
+apsis/
+iron-man-toronto/
+iron-man-toronto-3d/
+quantum-game/
+quantum-orbital/
